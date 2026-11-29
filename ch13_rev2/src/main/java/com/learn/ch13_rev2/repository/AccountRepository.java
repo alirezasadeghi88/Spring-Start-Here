@@ -6,4 +6,9 @@ public class AccountRepository {
     public AccountRepository(JdbcTemplate jdbc) {
         this.jdbc = jdbc;
     }
+
+    public Account findAccountById(long id) {
+        String sql = "SELECT * FROM account WHERE id = ?";
+        return jdbc.queryForObject(sql, new AccountRowMapper(), id);
+    }
 }
