@@ -11,4 +11,9 @@ public class AccountRepository {
         String sql = "SELECT * FROM account WHERE id = ?";
         return jdbc.queryForObject(sql, new AccountRowMapper(), id);
     }
+
+    public void changeAmount(long id, BigDecimal amount) {
+        String sql = "UPDATE account SET amount = ? WHERE id = ?";
+        jdbc.update(sql, amount, id);
+    }
 }
