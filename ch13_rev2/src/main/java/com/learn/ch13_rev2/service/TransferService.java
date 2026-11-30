@@ -4,6 +4,7 @@ import com.learn.ch13_rev2.model.Account;
 import com.learn.ch13_rev2.repository.AccountRepository;
 
 import java.math.BigDecimal;
+import java.util.List;
 
 @Service
 public class TransferService {
@@ -31,5 +32,9 @@ public class TransferService {
                 .changeAmount(idSender, senderNewAmount);
         accountRepository
                 .changeAmount(idReceiver, receiverNewAmount);
+    }
+
+    public List<Account> getAllAccounts() {
+        return accountRepository.findAllAccounts();
     }
 }
