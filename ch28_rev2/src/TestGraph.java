@@ -31,5 +31,7 @@ public class TestGraph {
         graph1.printEdges();
 
         String[] names = {"Peter", "Jane", "Mark", "Cindy", "Wendy"};
+
+        java.util.ArrayList<Edge> edgeList = new java.util.ArrayList<>();
     }
 }
