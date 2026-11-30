@@ -6,4 +6,9 @@ import com.learn.ch13_rev2.service.TransferService;
 public class AccountController {
 
     private final TransferService transferService;
+
+
+    public AccountController(TransferService transferService) {
+        this.transferService = transferService;
+    }
 }
