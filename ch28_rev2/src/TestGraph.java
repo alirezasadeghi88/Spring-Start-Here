@@ -33,5 +33,10 @@ public class TestGraph {
         String[] names = {"Peter", "Jane", "Mark", "Cindy", "Wendy"};
 
         java.util.ArrayList<Edge> edgeList = new java.util.ArrayList<>();
+
+        edgeList.add(new Edge(0, 2));
+        edgeList.add(new Edge(1, 2));
+        edgeList.add(new Edge(2, 4));
+        edgeList.add(new Edge(3, 4));
     }
 }
