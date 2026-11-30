@@ -18,5 +18,7 @@ public class TestGraph {
                 {10, 2}, {10, 4}, {10, 8}, {10, 11},
                 {11, 8}, {11, 9}, {11, 10}
         };
+
+        Graph<String> graph1 = new UnweightedGraph<>(vertices, edges);
     }
 }
