@@ -41,5 +41,10 @@ public class TestGraph {
 
         Graph<String> graph2 = new UnweightedGraph<>
               (java.util.Arrays.asList(names), edgeList);
+
+        System.out.println("\nThe number of vertices in graph2: "
+                + graph2.getSize());
+        System.out.println("The edges for graph2:");
+        graph2.printEdges();
     }
 }
