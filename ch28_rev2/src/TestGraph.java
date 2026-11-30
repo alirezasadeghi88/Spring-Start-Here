@@ -27,5 +27,6 @@ public class TestGraph {
                 + graph1.getVertex(1));
         System.out.println("The index for Miami is " +
                 graph1.getIndex("Miami"));
+        System.out.println("The edges for graph1:");
     }
 }
