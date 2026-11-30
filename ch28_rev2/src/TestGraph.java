@@ -25,5 +25,7 @@ public class TestGraph {
                 + graph1.getSize());
         System.out.println("The vertex with index 1 is "
                 + graph1.getVertex(1));
+        System.out.println("The index for Miami is " +
+                graph1.getIndex("Miami"));
     }
 }
