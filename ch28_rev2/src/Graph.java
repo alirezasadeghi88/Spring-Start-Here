@@ -8,4 +8,5 @@ public interface Graph<V> {
     public void printEdges();
     public void clear();
     public boolean addVertex(V vertex);
+    public boolean addEdge(int u, int v);
 }
