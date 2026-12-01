@@ -5,4 +5,5 @@ public interface Graph<V> {
     public int getIndex(V v);
     public java.util.List<Integer> getNeighbors(int index);
     public int getDegree(int v);
+    public void printEdges();
 }
