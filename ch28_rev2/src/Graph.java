@@ -10,4 +10,5 @@ public interface Graph<V> {
     public boolean addVertex(V vertex);
     public boolean addEdge(int u, int v);
     public boolean addEdge(Edge e);
+    public boolean remove(V v);
 }
