@@ -13,4 +13,5 @@ public interface Graph<V> {
     public boolean remove(V v);
     public boolean remove(int u, int v);
     public UnweightedGraph<V>.SearchTree dfs(int v);
+    public UnweightedGraph<V>.SearchTree bfs(int v);
 }
