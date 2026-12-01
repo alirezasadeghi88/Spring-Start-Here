@@ -43,6 +43,7 @@ public class TransferService {
             long idSender,
             long idReceiver,
             BigDecimal amount) {
-
+        Account sender = accountRepository.findAccountById(idSender);
+        Account receiver = accountRepository.findAccountById(idReceiver);
     }
 }
