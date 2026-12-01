@@ -7,4 +7,5 @@ public interface Graph<V> {
     public int getDegree(int v);
     public void printEdges();
     public void clear();
+    public boolean addVertex(V vertex);
 }
