@@ -12,4 +12,5 @@ public interface Graph<V> {
     public boolean addEdge(Edge e);
     public boolean remove(V v);
     public boolean remove(int u, int v);
+    public UnweightedGraph<V>.SearchTree dfs(int v);
 }
