@@ -1,4 +1,6 @@
 package com.learn.ch14_rev2.repository;
 
-public interface AccountRepository {
+import com.learn.ch14_rev2.model.Account;
+
+public interface AccountRepository extends CrudRepository<Account, Long> {
 }
