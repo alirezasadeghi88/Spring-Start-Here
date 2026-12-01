@@ -37,4 +37,12 @@ public class TransferService {
     public List<Account> getAllAccounts() {
         return accountRepository.findAllAccounts();
     }
+
+    @Transactional
+    public void transferMoney(
+            long idSender,
+            long idReceiver,
+            BigDecimal amount) {
+
+    }
 }
