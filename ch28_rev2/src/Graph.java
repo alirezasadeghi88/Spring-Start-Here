@@ -1,2 +1,3 @@
-public class Graph {
+public interface Graph<V> {
+    public int getSize();
 }
