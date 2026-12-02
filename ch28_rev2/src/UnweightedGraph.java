@@ -1,2 +1,2 @@
-public class UnweightedGraph {
+public class UnweightedGraph <V> implements Graph<V>{
 }
