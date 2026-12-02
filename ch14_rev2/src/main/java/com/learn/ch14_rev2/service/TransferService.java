@@ -27,5 +27,8 @@ public class TransferService {
         Account receiver =
         accountRepository.findById(idReceiver)
                 .orElseThrow(() -> new AccountNotFoundException());
+
+        BigDecimal senderNewAmount =
+        sender.getAmount().subtract(amount);
     }
 }
