@@ -23,5 +23,9 @@ public class TransferService {
         Account sender =
         accountRepository.findById(idSender)
         .orElseThrow(() -> new AccountNotFoundException());
+
+        Account receiver =
+        accountRepository.findById(idReceiver)
+                .orElseThrow(() -> new AccountNotFoundException());
     }
 }
