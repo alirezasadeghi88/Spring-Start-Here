@@ -8,4 +8,11 @@ public class UnweightedGraph <V> implements Graph<V>{
 
     protected UnweightedGraph() {
     }
+
+    protected UnweightedGraph(V[] vertices, int[][] edges) {
+        for (int i = 0; i < vertices.length; i++)
+            addVertex(vertices[i]);
+
+        createAdjacencyLists(edges, vertices.length);
+    }
 }
