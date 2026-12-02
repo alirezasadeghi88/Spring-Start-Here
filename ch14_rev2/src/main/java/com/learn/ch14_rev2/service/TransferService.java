@@ -1,7 +1,9 @@
 package com.learn.ch14_rev2.service;
 
+import com.learn.ch14_rev2.model.Account;
 import com.learn.ch14_rev2.repository.AccountRepository;
 
+import javax.security.auth.login.AccountNotFoundException;
 import java.math.BigDecimal;
 
 @Service
@@ -18,6 +20,8 @@ public class TransferService {
             long idSender,
             long idReceiver,
             BigDecimal amount) {
-
+        Account sender =
+        accountRepository.findById(idSender)
+        .orElseThrow(() -> new AccountNotFoundException());
     }
 }
