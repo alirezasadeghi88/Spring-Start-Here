@@ -30,5 +30,8 @@ public class TransferService {
 
         BigDecimal senderNewAmount =
         sender.getAmount().subtract(amount);
+
+        BigDecimal receiverNewAmount =
+        receiver.getAmount().add(amount);
     }
 }
