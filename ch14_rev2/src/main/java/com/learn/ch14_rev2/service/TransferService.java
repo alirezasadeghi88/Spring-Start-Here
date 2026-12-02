@@ -36,5 +36,8 @@ public class TransferService {
 
         accountRepository                                        
       .changeAmount(idSender, senderNewAmount);
+
+        accountRepository
+      .changeAmount(idReceiver, receiverNewAmount);
     }
 }
