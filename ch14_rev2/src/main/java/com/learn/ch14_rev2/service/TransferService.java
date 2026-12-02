@@ -5,6 +5,7 @@ import com.learn.ch14_rev2.repository.AccountRepository;
 
 import javax.security.auth.login.AccountNotFoundException;
 import java.math.BigDecimal;
+import java.util.List;
 
 @Service
 public class TransferService {
@@ -43,5 +44,9 @@ public class TransferService {
 
     public Iterable<Account> getAllAccounts() {
         return accountRepository.findAll();
+    }
+
+    public List<Account> findAccountsByName(String name) {
+        return accountRepository.findAccountsByName(name);
     }
 }
