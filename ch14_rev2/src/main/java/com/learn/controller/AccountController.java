@@ -1,5 +1,7 @@
 package com.learn.controller;
 
+import com.learn.ch14_rev2.model.Account;
+import com.learn.ch14_rev2.model.TransferRequest;
 import com.learn.ch14_rev2.service.TransferService;
 
 @RestController
@@ -18,5 +20,16 @@ public class AccountController {
                 request.getSenderAccountId(),
                 request.getReceiverAccountId(),
                 request.getAmount());
+    }
+
+    @GetMapping("/accounts")
+    public Iterable<Account> getAllAccounts(
+            @RequestParam(required = false) String name
+    ) {
+        if (name == null) {
+            return transferService.getAllAccounts();
+        } else {
+            return transferService.findAccountsByName(name);
+        }
     }
 }
