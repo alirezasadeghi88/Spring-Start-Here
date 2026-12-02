@@ -40,4 +40,8 @@ public class TransferService {
         accountRepository
       .changeAmount(idReceiver, receiverNewAmount);
     }
+
+    public Iterable<Account> getAllAccounts() {
+        return accountRepository.findAll();
+    }
 }
