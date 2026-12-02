@@ -15,4 +15,10 @@ public class UnweightedGraph <V> implements Graph<V>{
 
         createAdjacencyLists(edges, vertices.length);
     }
+
+    protected UnweightedGraph(List<V> vertices, List<Edge> edges) {
+        for (int i = 0; i < vertices.size(); i++)
+            addVertex(vertices.get(i));
+        createAdjacencyLists(edges, vertices.size());
+    }
 }
