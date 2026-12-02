@@ -24,8 +24,14 @@ public class UnweightedGraph <V> implements Graph<V>{
 
     protected UnweightedGraph(List<Edge> edges, int numberOfVertices) {
         for (int i = 0; i < numberOfVertices; i++)
-            addVertex((V)(Integer.valueOf(i))); // vertices is {0, 1, . . . }
+            addVertex((V)(Integer.valueOf(i)));
 
         createAdjacencyLists(edges, numberOfVertices);
+    }
+
+    protected UnweightedGraph(int[][] edges, int numberOfVertices) {
+          for (int i = 0; i < numberOfVertices; i++)
+              addVertex((V)(Integer.valueOf(i)));
+          createAdjacencyLists(edges, numberOfVertices);
     }
 }
