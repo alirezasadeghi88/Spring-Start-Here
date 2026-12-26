@@ -8,5 +8,7 @@ public class Main {
         Parrot p = new Parrot();
         var context =
                 new AnnotationConfigApplicationContext();
+
+        Parrot parrot = new Parrot();
     }
 }
